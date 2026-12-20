@@ -1,0 +1,6 @@
+{
+  "name": "server-scanner", 
+  "tree": {
+    "$path": "Src"
+  }
+}
